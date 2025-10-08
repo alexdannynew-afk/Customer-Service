@@ -1,0 +1,2377 @@
+(node:15056) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:19424) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:17440) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16308) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:19780) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.select (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:407:12)
+    at async Users.findAll (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:1140:21)
+    at async Users.findOne (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:1240:12)
+    at async changePassword (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\UserAccount\changePassword.js:19:18) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Unknown column 'store' in 'field list'
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Query.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_FIELD_ERROR',
+    errno: 1054,
+    sqlState: '42S22',
+    sqlMessage: "Unknown column 'store' in 'field list'",
+    sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+    parameters: undefined
+  },
+  original: Error: Unknown column 'store' in 'field list'
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Query.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_FIELD_ERROR',
+    errno: 1054,
+    sqlState: '42S22',
+    sqlMessage: "Unknown column 'store' in 'field list'",
+    sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+    parameters: undefined
+  },
+  sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+  parameters: {}
+}
+
+Node.js v22.17.0
+(node:2584) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.select (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:407:12)
+    at async Users.findAll (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:1140:21)
+    at async Users.findOne (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:1240:12)
+    at async changePassword (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\UserAccount\changePassword.js:19:18) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Unknown column 'store' in 'field list'
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Query.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_FIELD_ERROR',
+    errno: 1054,
+    sqlState: '42S22',
+    sqlMessage: "Unknown column 'store' in 'field list'",
+    sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+    parameters: undefined
+  },
+  original: Error: Unknown column 'store' in 'field list'
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Query.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_FIELD_ERROR',
+    errno: 1054,
+    sqlState: '42S22',
+    sqlMessage: "Unknown column 'store' in 'field list'",
+    sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+    parameters: undefined
+  },
+  sql: "SELECT `id`, `first_name`, `last_name`, `user_name`, `password`, `account_type`, `position`, `department`, `role`, `store`, `createdAt`, `updatedAt` FROM `Users` AS `Users` WHERE `Users`.`user_name` = '10000679';",
+  parameters: {}
+}
+
+Node.js v22.17.0
+(node:20792) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2484) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4500) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:692) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3944) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15684) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3620) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3300) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15740) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1088) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15148) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:932) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4312) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16040) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3016) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:892) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2396) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1628) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:988) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15388) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16152) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:48', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:48', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:48', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:56', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:56', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 06:53:56', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 06:55:35', 98 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 06:55:35', 98 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000683, 'Canceled', '2025-09-02 06:55:35', 98 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:01', 134 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:01', 134 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:01', 134 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:49', 134 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:49', 134 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10003147, 'Canceled', '2025-09-02 06:58:49', 134 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:19:48', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:19:48', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:19:48', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:24', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:24', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:24', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:39', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:39', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:39', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:58', 206 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:58', 206 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:20:58', 206 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:21:04', 206 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:21:04', 206 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:21:04', 206 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:48:00', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:48:00', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:48:00', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:49:17', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:49:17', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:49:17', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:51:38', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:51:38', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:51:38', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:55:54', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:55:54', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:55:54', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:58:48', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:58:48', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 09:58:48', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:16:29', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:16:29', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:16:29', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:13', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:13', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:13', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:33', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:33', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:33', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:56', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:56', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 10:17:56', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:36', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:36', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:36', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:47', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:47', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:47', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:52', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:52', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-02 10:21:52', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 11:28:41', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 11:28:41', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-02 11:28:41', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 11:40:34', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-02 11:40:34', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-02 11:40:34', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000694,
+      'o2c_completed',
+      null,
+      '325034221 next 325034224 next 3250 next 3250229 and 325034231',
+      '325034220 next 3250228 and 325034225',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      193
+    ]
+  },
+  original: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000694,
+      'o2c_completed',
+      null,
+      '325034221 next 325034224 next 3250 next 3250229 and 325034231',
+      '325034220 next 3250228 and 325034225',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      193
+    ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+  parameters: [
+    'EWM',
+    10000694,
+    'o2c_completed',
+    null,
+    '325034221 next 325034224 next 3250 next 3250229 and 325034231',
+    '325034220 next 3250228 and 325034225',
+    null,
+    'AA1',
+    'AA2',
+    null,
+    'false',
+    'false',
+    'true',
+    193
+  ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:24:15', 192 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:24:15', 192 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:24:15', 192 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:36:21', 145 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:36:21', 145 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000683, 'Canceled', '2025-09-02 12:36:21', 145 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 13:27:35', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-02 13:27:35', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-02 13:27:35', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000694,
+      'o2c_completed',
+      null,
+      '325034472 next 325034479 next 325034490 and 325034495',
+      '325034469 next  325034476 next 325034486  and 325034492',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      201
+    ]
+  },
+  original: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000694,
+      'o2c_completed',
+      null,
+      '325034472 next 325034479 next 325034490 and 325034495',
+      '325034469 next  325034476 next 325034486  and 325034492',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      201
+    ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+  parameters: [
+    'EWM',
+    10000694,
+    'o2c_completed',
+    null,
+    '325034472 next 325034479 next 325034490 and 325034495',
+    '325034469 next  325034476 next 325034486  and 325034492',
+    null,
+    'AA1',
+    'AA2',
+    null,
+    'false',
+    'false',
+    'true',
+    201
+  ]
+}
+(node:15848) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-03 01:41:01', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'canceled', '2025-09-03 01:41:01', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'canceled', '2025-09-03 01:41:01', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:44:31', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:44:31', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:44:31', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:49:06', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:49:06', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:49:06', 97 ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:50:06', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:50:06', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-03 01:50:06', 97 ]
+}
+(node:2108) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4632) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 02:43:23', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 02:43:23', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-03 02:43:23', 97 ]
+}
+(node:15704) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 04:19:31', 97 ]
+  },
+  original: Error: Column 'next_service_point' cannot be null
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_BAD_NULL_ERROR',
+    errno: 1048,
+    sqlState: '23000',
+    sqlMessage: "Column 'next_service_point' cannot be null",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+    parameters: [ null, 10000752, 'Canceled', '2025-09-03 04:19:31', 97 ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=? WHERE `id` = ?',
+  parameters: [ null, 10000752, 'Canceled', '2025-09-03 04:19:31', 97 ]
+}
+(node:21360) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,3250349259',
+      '325034901,325034903,325034904,325034916,325032349',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  original: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,3250349259',
+      '325034901,325034903,325034904,325034916,325032349',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+  parameters: [
+    'EWM',
+    10000752,
+    'o2c_completed',
+    null,
+    '325034900,325034902,325034905,325034913,3250349259',
+    '325034901,325034903,325034904,325034916,325032349',
+    null,
+    'AA1',
+    'AA2',
+    null,
+    'false',
+    'false',
+    'true',
+    228
+  ]
+}
+(node:2812) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1136) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,325034925',
+      '325034901,325034903,325034904,325034916,325034923',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  original: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,325034925',
+      '325034901,325034903,325034904,325034916,325034923',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+  parameters: [
+    'EWM',
+    10000752,
+    'o2c_completed',
+    null,
+    '325034900,325034902,325034905,325034913,325034925',
+    '325034901,325034903,325034904,325034916,325034923',
+    null,
+    'AA1',
+    'AA2',
+    null,
+    'false',
+    'false',
+    'true',
+    228
+  ]
+}
+Update error: Error
+    at Query.run (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\mysql\query.js:52:25)
+    at C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\sequelize.js:315:28
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async MySQLQueryInterface.bulkUpdate (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\dialects\abstract\query-interface.js:366:12)
+    at async CustomerQueue.update (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\sequelize\lib\model.js:2010:28)
+    at async updateQueue (C:\Users\EPSS\Documents\projects\ECPIS\server\src\controllers\CustomerService\firstUpdate.js:6:20) {
+  name: 'SequelizeDatabaseError',
+  parent: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,325034925',
+      '325034901,325034903,325034904,325034916,325034923',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  original: Error: Data too long for column 'aa1_odn' at row 1
+      at Packet.asError (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packets\packet.js:728:17)
+      at Execute.execute (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\commands\command.js:29:26)
+      at Connection.handlePacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:481:34)
+      at PacketParser.onPacket (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:97:12)
+      at PacketParser.executeStart (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\packet_parser.js:75:16)
+      at Socket.<anonymous> (C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\mysql2\lib\connection.js:104:25)
+      at Socket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5) {
+    code: 'ER_DATA_TOO_LONG',
+    errno: 1406,
+    sqlState: '22001',
+    sqlMessage: "Data too long for column 'aa1_odn' at row 1",
+    sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+    parameters: [
+      'EWM',
+      10000752,
+      'o2c_completed',
+      null,
+      '325034900,325034902,325034905,325034913,325034925',
+      '325034901,325034903,325034904,325034916,325034923',
+      null,
+      'AA1',
+      'AA2',
+      null,
+      'false',
+      'false',
+      'true',
+      228
+    ]
+  },
+  sql: 'UPDATE `customer_queue` SET `next_service_point`=?,`assigned_officer_id`=?,`status`=?,`completed_at`=?,`aa1_odn`=?,`aa2_odn`=?,`aa3_odn`=?,`store_id_1`=?,`store_id_2`=?,`store_id_3`=?,`store_completed_1`=?,`store_completed_2`=?,`store_completed_3`=? WHERE `id` = ?',
+  parameters: [
+    'EWM',
+    10000752,
+    'o2c_completed',
+    null,
+    '325034900,325034902,325034905,325034913,325034925',
+    '325034901,325034903,325034904,325034916,325034923',
+    null,
+    'AA1',
+    'AA2',
+    null,
+    'false',
+    'false',
+    'true',
+    228
+  ]
+}
+(node:1868) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4920) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15884) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4204) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15624) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2644) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2564) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15528) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3880) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15244) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:628) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2088) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1904) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:22256) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15556) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4864) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:19708) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15452) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16368) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1560) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2124) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1996) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15860) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2904) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14984) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3720) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3608) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4112) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1872) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:960) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16472) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16380) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2336) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:5236) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:9332) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4868) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1536) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4852) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4924) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16352) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16040) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16472) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15464) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15848) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:18528) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3804) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3272) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1912) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4620) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15764) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:312) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15836) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1412) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15512) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:5028) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1508) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1460) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3964) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1396) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1212) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1328) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16028) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4300) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15928) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1320) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4208) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:540) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:5012) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2596) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15172) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3408) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15660) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16452) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15456) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3828) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14832) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:5636) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3760) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15764) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4952) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15896) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3676) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:4016) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15096) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:10744) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2084) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15228) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2988) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:9068) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:736) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15412) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1632) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:15972) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:11192) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14232) [SEQUELIZE0004] DeprecationWarning: A boolean value was passed to options.operatorsAliases. This is a no-op with v5 and should be removed.
+(Use `node --trace-deprecation ...` to show where the warning was created)

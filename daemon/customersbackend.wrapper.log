@@ -1,0 +1,340 @@
+2025-08-22 02:38:58 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 02:38:58 - Started 15200
+2025-08-22 02:40:38 - Stopping customersbackend.exe
+2025-08-22 02:40:38 - ProcessKill 15200
+2025-08-22 02:40:38 - Found child process: 21472 Name: conhost.exe
+2025-08-22 02:40:38 - Found child process: 15056 Name: node.exe
+2025-08-22 02:40:38 - Stopping process 21472
+2025-08-22 02:40:38 - Send SIGINT 21472
+2025-08-22 02:40:38 - SIGINT to 21472 failed - Killing as fallback
+2025-08-22 02:40:38 - Stopping process 15056
+2025-08-22 02:40:38 - Send SIGINT 15056
+2025-08-22 02:40:38 - SIGINT to 15056 failed - Killing as fallback
+2025-08-22 02:40:38 - Stopping process 15200
+2025-08-22 02:40:38 - Send SIGINT 15200
+2025-08-22 02:40:38 - SIGINT to 15200 failed - Killing as fallback
+2025-08-22 02:40:38 - Finished customersbackend.exe
+2025-08-22 02:40:40 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 02:40:40 - Started 23012
+2025-08-22 02:48:11 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 02:48:11 - Started 16520
+2025-08-22 04:57:58 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 04:57:59 - Started 1292
+2025-08-22 08:37:38 - Stopping customersbackend.exe
+2025-08-22 08:37:39 - ProcessKill 1292
+2025-08-22 08:37:47 - Shutdown exception
+Message:The type initializer for 'System.Management.ManagementPath' threw an exception.
+Stacktrace:   at System.Management.ManagementScope._Clone(ManagementScope scope, IdentifierChangedEventHandler handler)
+   at System.Management.ManagementObjectSearcher..ctor(ManagementScope scope, ObjectQuery query, EnumerationOptions options)
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2025-08-22 08:41:48 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 08:41:49 - Started 18424
+2025-08-22 20:33:15 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-22 20:33:15 - Started 2820
+2025-08-23 00:10:30 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-23 00:10:30 - Started 3460
+2025-08-27 00:36:14 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 00:36:14 - Started 2744
+2025-08-27 02:45:05 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 02:45:05 - Started 3544
+2025-08-27 02:59:11 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 02:59:11 - Started 4004
+2025-08-27 04:11:27 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 04:11:27 - Started 13964
+2025-08-27 05:30:46 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 05:30:46 - Started 1168
+2025-08-27 08:16:54 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-27 08:16:54 - Started 15676
+2025-08-28 18:50:10 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-28 18:50:10 - Started 1164
+2025-08-28 19:40:12 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-28 19:40:12 - Started 2248
+2025-08-30 02:34:55 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-30 02:34:55 - Started 15860
+2025-08-30 03:20:45 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-30 03:20:45 - Started 2304
+2025-08-30 23:27:54 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-30 23:27:54 - Started 2608
+2025-08-30 23:32:44 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-30 23:32:44 - Started 4116
+2025-08-31 22:22:33 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-08-31 22:22:33 - Started 3824
+2025-09-01 00:00:29 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-01 00:00:29 - Started 1484
+2025-09-02 03:33:03 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-02 03:33:03 - Started 15952
+2025-09-02 04:46:20 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-02 04:46:20 - Started 16284
+2025-09-02 05:40:42 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-02 05:40:42 - Started 15988
+2025-09-02 18:32:00 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-02 18:32:00 - Started 1764
+2025-09-02 18:38:05 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-02 18:38:05 - Started 4960
+2025-09-03 04:10:45 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 04:10:45 - Started 4056
+2025-09-03 04:58:47 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 04:58:47 - Started 4692
+2025-09-03 05:13:30 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 05:13:30 - Started 3532
+2025-09-03 06:13:08 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 06:13:08 - Started 4688
+2025-09-03 07:41:36 - Stopping customersbackend.exe
+2025-09-03 07:41:36 - ProcessKill 4688
+2025-09-03 07:41:39 - Found child process: 4656 Name: conhost.exe
+2025-09-03 07:41:39 - Found child process: 15704 Name: node.exe
+2025-09-03 07:41:39 - Stopping process 4656
+2025-09-03 07:41:40 - Send SIGINT 4656
+2025-09-03 07:41:40 - SIGINT to 4656 failed - Killing as fallback
+2025-09-03 07:41:40 - Stopping process 15704
+2025-09-03 07:41:40 - Send SIGINT 15704
+2025-09-03 07:41:40 - SIGINT to 15704 failed - Killing as fallback
+2025-09-03 07:41:40 - Stopping process 4688
+2025-09-03 07:41:40 - Send SIGINT 4688
+2025-09-03 07:41:40 - SIGINT to 4688 failed - Killing as fallback
+2025-09-03 07:41:40 - Finished customersbackend.exe
+2025-09-03 09:11:23 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 09:11:23 - Started 20144
+2025-09-03 21:26:25 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 21:26:25 - Started 3020
+2025-09-03 21:53:11 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-03 21:53:11 - Started 2544
+2025-09-04 00:53:44 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 00:53:44 - Started 2236
+2025-09-04 16:48:17 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 16:48:17 - Started 2012
+2025-09-04 16:52:54 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 16:52:54 - Started 15680
+2025-09-04 17:09:35 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 17:09:35 - Started 980
+2025-09-04 18:33:45 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 18:33:45 - Started 3240
+2025-09-04 18:41:25 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 18:41:25 - Started 3408
+2025-09-04 19:02:35 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-04 19:02:35 - Started 2004
+2025-09-06 10:00:46 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 10:00:46 - Started 15988
+2025-09-06 10:05:52 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 10:05:52 - Started 15724
+2025-09-06 20:40:17 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 20:40:17 - Started 16112
+2025-09-06 21:17:09 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 21:17:09 - Started 1492
+2025-09-06 16:56:04 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 16:56:04 - Started 964
+2025-09-06 18:17:20 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 18:17:20 - Started 4644
+2025-09-06 21:13:49 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-06 21:13:49 - Started 3332
+2025-09-08 08:09:27 - Stopping customersbackend.exe
+2025-09-08 08:09:27 - ProcessKill 3332
+2025-09-08 08:09:36 - Found child process: 1124 Name: conhost.exe
+2025-09-08 08:09:36 - Found child process: 1904 Name: node.exe
+2025-09-08 08:09:36 - Stopping process 1124
+2025-09-08 08:09:36 - Send SIGINT 1124
+2025-09-08 08:09:37 - SIGINT to 1124 failed - Killing as fallback
+2025-09-08 08:09:37 - Stopping process 1904
+2025-09-08 08:09:37 - Send SIGINT 1904
+2025-09-08 08:09:37 - SIGINT to 1904 failed - Killing as fallback
+2025-09-08 08:09:37 - Stopping process 3332
+2025-09-08 08:09:37 - Send SIGINT 3332
+2025-09-08 08:09:37 - SIGINT to 3332 failed - Killing as fallback
+2025-09-08 08:09:37 - Finished customersbackend.exe
+2025-09-08 08:09:47 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 08:09:47 - Started 15204
+2025-09-08 13:29:03 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 13:29:03 - Started 4380
+2025-09-08 13:30:00 - Stopping customersbackend.exe
+2025-09-08 13:30:00 - ProcessKill 4380
+2025-09-08 13:30:10 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2025-09-08 13:34:02 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 13:34:02 - Started 15384
+2025-09-08 14:02:15 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 14:02:15 - Started 2660
+2025-09-08 15:15:22 - Stopping customersbackend.exe
+2025-09-08 15:15:22 - ProcessKill 2660
+2025-09-08 15:15:24 - Found child process: 3400 Name: conhost.exe
+2025-09-08 15:15:24 - Found child process: 4864 Name: node.exe
+2025-09-08 15:15:24 - Stopping process 3400
+2025-09-08 15:15:25 - Send SIGINT 3400
+2025-09-08 15:15:25 - SIGINT to 3400 failed - Killing as fallback
+2025-09-08 15:15:25 - Stopping process 4864
+2025-09-08 15:15:25 - Send SIGINT 4864
+2025-09-08 15:15:25 - SIGINT to 4864 failed - Killing as fallback
+2025-09-08 15:15:25 - Stopping process 2660
+2025-09-08 15:15:25 - Send SIGINT 2660
+2025-09-08 15:15:25 - SIGINT to 2660 failed - Killing as fallback
+2025-09-08 15:15:25 - Finished customersbackend.exe
+2025-09-08 15:15:27 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 15:15:27 - Started 19164
+2025-09-08 16:59:20 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-08 16:59:20 - Started 2568
+2025-09-09 08:52:03 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-09 08:52:03 - Started 1080
+2025-09-10 09:02:14 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 09:02:14 - Started 16268
+2025-09-10 09:12:32 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 09:12:32 - Started 15376
+2025-09-10 11:07:22 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 11:07:22 - Started 15668
+2025-09-10 12:17:30 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 12:17:30 - Started 1124
+2025-09-10 13:51:41 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 13:51:41 - Started 1460
+2025-09-10 19:16:14 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 19:16:14 - Started 3356
+2025-09-10 21:45:31 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-10 21:45:31 - Started 15856
+2025-09-11 22:42:18 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-11 22:42:18 - Started 3484
+2025-09-11 22:51:26 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-11 22:51:26 - Started 2232
+2025-09-12 07:40:06 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-12 07:40:06 - Started 4392
+2025-09-12 15:41:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-12 15:41:01 - Started 15580
+2025-09-12 15:55:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-12 15:55:01 - Started 3192
+2025-09-13 02:12:39 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-13 02:12:39 - Started 1984
+2025-09-13 05:09:34 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-13 05:09:34 - Started 4892
+2025-09-13 14:46:41 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-13 14:46:42 - Started 3460
+2025-09-13 15:30:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-13 15:30:01 - Started 15484
+2025-09-14 05:56:03 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-14 05:56:03 - Started 2064
+2025-09-14 06:03:29 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-14 06:03:29 - Started 1800
+2025-09-15 10:14:17 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-15 10:14:17 - Started 2020
+2025-09-15 16:03:26 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-15 16:03:26 - Started 2628
+2025-09-17 11:59:10 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-17 11:59:10 - Started 3792
+2025-09-17 17:01:29 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-17 17:01:29 - Started 15864
+2025-09-18 09:07:46 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-18 09:07:46 - Started 3732
+2025-09-19 16:03:04 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-19 16:03:04 - Started 4168
+2025-09-20 09:53:52 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-20 09:53:52 - Started 4760
+2025-09-20 14:37:14 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-20 14:37:14 - Started 15000
+2025-09-20 14:53:40 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-20 14:53:41 - Started 1676
+2025-09-20 15:12:32 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-20 15:12:32 - Started 15632
+2025-09-20 18:55:24 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-20 18:55:24 - Started 3216
+2025-09-21 19:46:36 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-21 19:46:36 - Started 15188
+2025-09-22 08:53:28 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-22 08:53:28 - Started 2592
+2025-09-22 16:07:40 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-22 16:07:40 - Started 2464
+2025-09-22 16:29:19 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-22 16:29:19 - Started 1548
+2025-09-23 08:32:57 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-23 08:32:57 - Started 3516
+2025-09-23 10:13:20 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-23 10:13:20 - Started 15660
+2025-09-23 10:19:08 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-23 10:19:08 - Started 4380
+2025-09-24 07:02:22 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-24 07:02:22 - Started 540
+2025-09-24 07:10:38 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-24 07:10:38 - Started 984
+2025-09-24 16:43:36 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-24 16:43:36 - Started 2560
+2025-09-24 17:28:51 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-24 17:28:51 - Started 16048
+2025-09-25 04:33:17 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 04:33:17 - Started 15332
+2025-09-25 06:43:17 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 06:43:17 - Started 3892
+                                                                                                                                                                                                                                                                                                                                                                                                 2025-09-25 06:54:53 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 06:54:54 - Started 4940
+2025-09-25 10:19:02 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 10:19:02 - Started 4500
+2025-09-25 10:24:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 10:24:01 - Started 4560
+2025-09-25 11:42:47 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 11:42:47 - Started 724
+2025-09-25 13:53:34 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-25 13:53:34 - Started 3372
+2025-09-26 12:55:10 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-26 12:55:10 - Started 4532
+2025-09-27 17:23:27 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-27 17:23:27 - Started 2824
+2025-09-28 11:59:42 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-28 11:59:42 - Started 2016
+2025-09-28 12:13:30 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-28 12:13:30 - Started 3588
+2025-09-28 14:22:56 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-28 14:22:56 - Started 3380
+2025-09-28 16:02:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-28 16:02:01 - Started 2200
+2025-09-29 07:28:29 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-29 07:28:29 - Started 3116
+2025-09-29 07:34:09 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-29 07:34:09 - Started 15220
+2025-09-29 19:09:50 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-29 19:09:50 - Started 3104
+2025-09-29 19:42:58 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-29 19:42:58 - Started 15288
+2025-09-30 07:51:26 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-30 07:51:26 - Started 4536
+2025-09-30 07:56:06 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-30 07:56:06 - Started 4852
+2025-09-30 12:10:38 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-30 12:10:38 - Started 1412
+2025-09-30 14:09:21 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-09-30 14:09:21 - Started 15388
+                                                                                                                                                                                                                                                                                                                                                                                                 2025-10-02 08:49:31 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-02 08:49:31 - Started 15800
+2025-10-02 08:55:45 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-02 08:55:45 - Started 15472
+2025-10-04 09:02:21 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-04 09:02:21 - Started 536
+2025-10-04 09:33:58 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-04 09:33:58 - Started 15272
+2025-10-04 12:53:13 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-04 12:53:13 - Started 10848
+2025-10-04 14:00:54 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-04 14:00:54 - Started 3228
+2025-10-05 07:07:27 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-05 07:07:27 - Started 1572
+2025-10-05 11:27:01 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-05 11:27:01 - Started 15096
+2025-10-05 12:12:18 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-05 12:12:18 - Started 15192
+2025-10-05 12:27:20 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-05 12:27:20 - Started 15376
+2025-10-07 06:36:14 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-07 06:36:14 - Started 2488
+2025-10-07 11:08:28 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-07 11:08:28 - Started 4832
+2025-10-07 17:48:41 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-07 17:48:41 - Started 1660
+2025-10-08 08:11:24 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-08 08:11:24 - Started 1092
+2025-10-08 08:17:11 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\EPSS\Documents\projects\ECPIS\server\node_modules\node-windows\lib\wrapper.js --file C:\Users\EPSS\Documents\projects\ECPIS\server --scriptoptions= --log "CustomerS-Backend wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-10-08 08:17:11 - Started 14060
